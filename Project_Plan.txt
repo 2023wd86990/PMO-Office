@@ -1,0 +1,11 @@
+PMO Project Plan
+
+Project Name: PMO Office Management
+
+Objectives:
+1. Maintain project inventory.
+2. Track project progress.
+3. Coordinate project activities.
+4. Manage project documentation.
+
+Project Status: In Progress
